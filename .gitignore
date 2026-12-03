@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Scratch / rendered output
+*.png
+
+# Vendored example library (keeps its own git history)
+hexyexamples/
